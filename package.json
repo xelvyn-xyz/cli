@@ -1,0 +1,9 @@
+{
+  "name": "@xelvyn/cli",
+  "version": "0.1.0-beta.1",
+  "description": "XELVYN CLI - deploy and manage autonomous agents",
+  "license": "MIT",
+  "bin": {
+    "xelvyn": "bin/xelvyn.js"
+  }
+}
